@@ -41,15 +41,7 @@ Select any folder → add a strong password (or generate one instantly) → get 
 ## 📸 Screenshots
 
 ### Main Window (Dark Theme)
-![Main Window](https://via.placeholder.com/800x600/1e1e1e/ffffff?text=7z+Backup+Tool+-+Dark+UI)
-
-### During Backup (Progress + Messages)
-![Backup in Progress](https://via.placeholder.com/800x600/1e1e1e/ffffff?text=Compressing...+Encrypting...)
-
-### Generated Password
-![Password Generator](https://via.placeholder.com/800x600/1e1e1e/ffffff?text=Strong+Password+Generated)
-
-*(Replace the placeholder URLs with your actual screenshots once uploaded to the repo or via GitHub attachments.)*
+![Main Window - Dark Theme](https://github.com/user-attachments/assets/100c9391-d17c-477e-a13a-29bbfcddae24)
 
 ## 🚀 Quick Start
 
